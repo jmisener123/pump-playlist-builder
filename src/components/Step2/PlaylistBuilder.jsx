@@ -115,6 +115,17 @@ export function PlaylistBuilder({ mode = 'random' }) {
             {hasThemeFilters && (
               <span className="pill-accent max-w-full" title={getActiveThemeText()}>
                 <span className="truncate">{formatThemeLabel(state)}</span>
+                <button
+                  type="button"
+                  onClick={() => actions.setThemeFilters({ themeTags: [], instructorTags: [], selectedGenres: [] })}
+                  aria-label="Clear theme filters"
+                  title="Clear theme filters"
+                  className="shrink-0 ml-1 rounded hover:bg-white/20 focus-visible:outline focus-visible:outline-2 focus-visible:outline-white"
+                >
+                  <svg className="w-3.5 h-3.5" fill="none" stroke="currentColor" strokeWidth={2.5} viewBox="0 0 24 24" aria-hidden="true">
+                    <path strokeLinecap="round" strokeLinejoin="round" d="M6 18L18 6M6 6l12 12" />
+                  </svg>
+                </button>
               </span>
             )}
             {hasThemeFilters && hasAnyTracks && (
