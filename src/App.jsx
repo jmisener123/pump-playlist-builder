@@ -4,6 +4,7 @@ import { ToastProvider } from './context/ToastContext'
 import { usePlaylistBuilder } from './hooks/usePlaylistBuilder'
 import { INSTRUCTOR_TAGS } from './utils/themes'
 import { Header } from './components/Header'
+import { WhatsNew } from './components/WhatsNew'
 import { Footer } from './components/Footer'
 import { ReleaseSelector } from './components/Step1/ReleaseSelector'
 import { QuickGenerate } from './components/Step2/QuickGenerate'
@@ -116,6 +117,8 @@ function PlaylistApp() {
           onBrowseThemes={handleBrowseThemes}
           slotCount={slotCount}
         />
+
+        <WhatsNew onThemeSelect={handleThemeSelect} />
 
         <section className="mb-10">
           <ReleaseSelector />
