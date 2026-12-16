@@ -2,6 +2,7 @@
  * Tag emoji mappings
  */
 export const TAG_EMOJIS = {
+  "90s": "💿",
   "Halloween": "🎃",
   "Heaven and Hell": "😇😈",
   "Women of Pop": "👩‍🎤",
