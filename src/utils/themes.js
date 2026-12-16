@@ -98,6 +98,7 @@ export const THEMES = {
 
 // Theme tags that users can select for themed playlists
 export const THEME_TAGS = [
+  "4th of July",
   "90s",
   "Beast Mode",
   "Break-Up Songs",
@@ -133,6 +134,7 @@ export const THEME_SEASONS = {
   "Valentine's Day": { start: [1, 15], end: [2, 14] },
   "Spring": { start: [3, 1], end: [5, 31] },
   "Pride": { start: [5, 15], end: [6, 30] },
+  "4th of July": { start: [6, 15], end: [7, 4] },
   "Summer": { start: [6, 1], end: [8, 31] },
   "Fall": { start: [9, 1], end: [11, 30] },
   "Halloween": { start: [9, 15], end: [10, 31] },

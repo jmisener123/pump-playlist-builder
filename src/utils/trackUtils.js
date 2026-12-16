@@ -2,6 +2,7 @@
  * Tag emoji mappings
  */
 export const TAG_EMOJIS = {
+  "4th of July": "🇺🇸",
   "90s": "💿",
   "Halloween": "🎃",
   "Heaven and Hell": "😇😈",
