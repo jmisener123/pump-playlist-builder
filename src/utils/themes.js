@@ -98,6 +98,7 @@ export const THEMES = {
 
 // Theme tags that users can select for themed playlists
 export const THEME_TAGS = [
+  "90s",
   "Beast Mode",
   "Break-Up Songs",
   "Emo",
