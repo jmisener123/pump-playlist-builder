@@ -100,6 +100,7 @@ export function parseTags(tagString) {
  * Display names for tags whose data value reads awkwardly in the UI.
  */
 const TAG_DISPLAY_NAMES = {
+  "90s": "'90s",
   "Hard": "Hard Workout",
   "Heaven and Hell": "Heaven & Hell",
 }

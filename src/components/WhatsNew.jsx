@@ -1,4 +1,5 @@
 import React, { useState } from 'react'
+import { getTagDisplayName } from '../utils/trackUtils'
 
 const STORAGE_KEY = 'pump-playlist-whats-new'
 const UPDATE_VERSION = '2026-12-16'
@@ -32,7 +33,7 @@ export function WhatsNew({ onThemeSelect }) {
           <h2 className="eyebrow mb-1">What's new</h2>
           <p className="text-sm text-ink-600 dark:text-ink-300">
             Release 139 is here, plus new{' '}
-            <button type="button" className={themeLink} onClick={() => onThemeSelect('90s')}>💿 90s</button>
+            <button type="button" className={themeLink} onClick={() => onThemeSelect('90s')}>💿 {getTagDisplayName('90s')}</button>
             {' '}and{' '}
             <button type="button" className={themeLink} onClick={() => onThemeSelect('4th of July')}>🇺🇸 4th of July</button>
             {' '}themes.
